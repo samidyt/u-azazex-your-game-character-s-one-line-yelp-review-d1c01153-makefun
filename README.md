@@ -1,5 +1,9 @@
 # Your Game Character's One-Line Yelp Review of How You Play
 
+[![make.fun](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153.svg)](https://make.fun/c/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
+[![rank](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/samidyt/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153-makefun/rank.svg)](https://make.fun/c/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
+[![reward](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/samidyt/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153-makefun/reward.svg)](https://make.fun/c/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
+
 make.fun bounty entry — a program that writes one line (1–199 chars) to
 `/output/entry.txt`: a Yelp-style review written by a video game character,
 rating the player who controls them.
